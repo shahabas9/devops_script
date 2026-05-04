@@ -7,7 +7,7 @@
 
 # Date : 2026-05-01
 
-# A simple bash script to print Hostname , username and uptime
+# A simple bash script to check if a service is running and restart it if stopped
 
 # set -x : Enable script debugging
 

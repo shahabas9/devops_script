@@ -7,7 +7,7 @@
 
 # Date : 2026-05-01
 
-# A simple bash script to print Hostname , username and uptime
+# A simple bash script to monitor disk usage and trigger an alert
 
 # set -x : Enable script debugging
 

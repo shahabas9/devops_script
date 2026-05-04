@@ -7,7 +7,7 @@
 
 # Date : 2026-05-04
 
-# A simple bash script to print Hostname , username and uptime
+# A simple bash script to create a new user and set their password
 
 # set -x : Enable script debugging
 

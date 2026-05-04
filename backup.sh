@@ -7,7 +7,7 @@
 
 # Date : 2026-05-02
 
-# A simple bash script to check if the file exists
+# A simple bash script to create a backup using tar
 
 # set -x : Enable script debugging
 

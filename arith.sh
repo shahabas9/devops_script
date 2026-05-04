@@ -7,7 +7,7 @@
 
 # Date : 2026-05-01
 
-# A simple bash script to print "Hello World"
+# A simple bash script to perform basic arithmetic operations
 
 # set -x : Enable script debugging
 
