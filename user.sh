@@ -25,5 +25,6 @@ read -p "Enter the new username you want : " username
 
 sudo adduser -m $username
 sudo passwd $username
+sudo usermod -aG sudo $username
 
-echo "User created successfully" 
+echo "User created successfully with root privileges" 
